@@ -23335,6 +23335,13 @@ S:	Supported
 W:	https://wireless.docs.kernel.org/en/latest/en/users/drivers/wcn36xx.html
 F:	drivers/net/wireless/ath/wcn36xx/
 
+QUALCOMM XPCS DRIVER
+M:	Mohd Ayaan Anwar <mohd.anwar@oss.qualcomm.com>
+L:	netdev@vger.kernel.org
+S:	Maintained
+F:	Documentation/devicetree/bindings/net/pcs/qcom,nord-dw-xpcs.yaml
+F:	drivers/net/pcs/pcs-xpcs-qcom.c
+
 QUANTENNA QTNFMAC WIRELESS DRIVER
 M:	Igor Mitsyanko <imitsyanko@quantenna.com>
 R:	Sergey Matyukevich <geomatsi@gmail.com>
